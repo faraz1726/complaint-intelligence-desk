@@ -1,5 +1,5 @@
 'use strict';
-/* Complaint Intelligence Desk - rule-based, runs fully in the browser. Synthetic data only. */
+/* Complaint Intelligence Desk. */
 const LOCS={"Connaught Place":[28.632,77.219],"Karol Bagh":[28.651,77.19],"Laxmi Nagar":[28.63,77.277],"Dwarka":[28.592,77.046],"Rohini":[28.738,77.082],"Saket":[28.522,77.21],"Janakpuri":[28.621,77.082],"Pitampura":[28.703,77.131],"Lajpat Nagar":[28.57,77.243],"Mayur Vihar":[28.608,77.295],"Nehru Place":[28.549,77.253],"Chandni Chowk":[28.656,77.23],"Vasant Kunj":[28.52,77.158],"Okhla":[28.545,77.275],"Shahdara":[28.673,77.289],"Uttam Nagar":[28.62,77.055],"Narela":[28.853,77.092],"Mehrauli":[28.52,77.185],"Preet Vihar":[28.641,77.295],"Paschim Vihar":[28.67,77.1]};
 const TYPES={phone:{l:'Phone',c:'#36d1e8'},upi:{l:'UPI ID',c:'#b9a4ff'},url:{l:'Website',c:'#f9a8d4'},email:{l:'Email',c:'#fdba74'},account:{l:'Bank account',c:'#fde047'},amount:{l:'Amount',c:'#86efac'},date:{l:'Date',c:'#cbd5e1'},person:{l:'Person',c:'#93c5fd'},loc:{l:'Location',c:'#fca5a5'}};
 const LINK=['phone','upi','url','email','account'];
